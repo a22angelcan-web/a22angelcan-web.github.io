@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Horario de clase</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #f4f7f6;
+            color: #2c3e50;
+            margin: 0;
+            padding: 30px;
+        }
+        h1 {
+            color: #1a252f;
+            margin-bottom: 20px;
+            font-size: 2rem;
+        }
+        table {
+            border-collapse: collapse;
+            width: 100%;
+            max-width: 900px;
+            background-color: #ffffff;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+            border-radius: 8px;
+            overflow: hidden;
+        }
+        th, td {
+            border: 1px solid #dce1e5;
+            padding: 14px 10px;
+            text-align: center;
+            font-weight: 600;
+            font-size: 1rem;
+        }
+        th {
+            background-color: #1e3a5f;
+            color: #ffffff;
+            font-size: 1.05rem;
+            letter-spacing: 0.5px;
+        }
+        .hora {
+            background-color: #e9ecef;
+            color: #343a40;
+            font-weight: 600;
+            width: 140px;
+        }
+        /* Nueva paleta de colores para cada asignatura */
+        .sor {
+            background-color: #ffccd5; /* Rosa coral suave */
+            color: #590d22;
+        }
+        .apw {
+            background-color: #bde0fe; /* Azul cielo vibrante */
+            color: #023047;
+        }
+        .ser {
+            background-color: #e0aaff; /* Lila / Lavanda moderno */
+            color: #240046;
+        }
+        .opw {
+            background-color: #b7e4c7; /* Verde menta fresco */
+            color: #1b4332;
+        }
+        .si {
+            background-color: #ffe599; /* Amarillo ámbar cálido */
+            color: #5c4000;
+        }
+        .ingles {
+            background-color: #ffd6a5; /* Melocotón / Naranja pastel */
+            color: #6b2d00;
+        }
+        .pi {
+            background-color: #a8dadc; /* Turquesa / Aguamarina */
+            color: #1d3557;
+        }
+        .ipe {
+            background-color: #d8e2dc; /* Gris salvia / Piedra */
+            color: #2b2d42;
+        }
+        .recreo, .fin {
+            background-color: #f1f3f5;
+            color: #495057;
+            font-weight: 700;
+            letter-spacing: 0.5px;
+        }
+        .volver {
+            display: inline-block;
+            margin-top: 22px;
+            padding: 8px 14px;
+            background-color: #ffffff;
+            color: #1e3a5f;
+            text-decoration: none;
+            border-radius: 6px;
+            border: 1px solid #dce1e5;
+            font-weight: 500;
+        }
+        .volver:hover {
+            background-color: #eef5ff;
+            border-color: #1e3a5f;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>Horario clase</h1>
+
+    <table>
+        <thead>
+            <tr>
+                <th></th>
+                <th>Lunes</th>
+                <th>Martes</th>
+                <th>Miércoles</th>
+                <th>Jueves</th>
+                <th>Viernes</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td class="hora">8:15 a 9:15</td>
+                <td class="sor">Sor</td>
+                <td class="sor" rowspan="2">Sor</td>
+                <td class="opw">Opw</td>
+                <td class="si" rowspan="2">Si</td>
+                <td class="si" rowspan="2">Si</td>
+            </tr>
+            <tr>
+                <td class="hora">9:15 a 10:15</td>
+                <td class="apw">Apw</td>
+                <td class="apw">Apw</td>
+            </tr>
+            <tr>
+                <td class="hora">10:15 a 11:15</td>
+                <td class="ser">Ser</td>
+                <td class="ingles">Inglés</td>
+                <td class="ser">Ser</td>
+                <td class="sor">Sor</td>
+                <td class="opw">Opw</td>
+            </tr>
+            <tr>
+                <td class="hora">11:15 a 11:45</td>
+                <td class="recreo" colspan="5">Recreo</td>
+            </tr>
+            <tr>
+                <td class="hora">11:45 a 12:45</td>
+                <td class="pi">Pi</td>
+                <td class="ipe">Ipe</td>
+                <td class="sor">Sor</td>
+                <td class="ser">Ser</td>
+                <td class="ipe">Ipe</td>
+            </tr>
+            <tr>
+                <td class="hora">12:45 a 13:45</td>
+                <td class="opw">Opw</td>
+                <td class="ser" rowspan="2">Ser</td>
+                <td class="pi">Pi</td>
+                <td class="apw" rowspan="2">Apw</td>
+                <td class="sor">Sor</td>
+            </tr>
+            <tr>
+                <td class="hora">13:45 a 14:45</td>
+                <td class="ipe">Ipe</td>
+                <td class="ingles">Inglés</td>
+                <td class="ser">Ser</td>
+            </tr>
+            <tr>
+                <td class="fin" colspan="6">Fin de la jornada: 14:45</td>
+            </tr>
+        </tbody>
+    </table>
+
+    <a href="../index.html" class="volver">Volver a inicio</a>
+
+</body>
+</html>

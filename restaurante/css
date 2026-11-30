@@ -1,0 +1,147 @@
+/* 1. Reseteo de márgenes, rellenos y modelo de caja */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* 2. Estilos generales del cuerpo de la página en formato RGB */
+body {
+    font-family: system-ui, -apple-system, sans-serif;
+    background-color: rgb(244, 244, 249);
+    color: rgb(51, 51, 51);
+    max-width: 700px;
+    margin: 40px auto;
+    padding: 20px;
+    line-height: 1.6;
+}
+
+/* 3. Clase compartida para el header y el footer del restaurante */
+.extremos-restaurante {
+    width: 100%;
+}
+
+/* 4. ID para el título principal del restaurante en azul oscuro */
+#titulo-restaurante {
+    font-size: 2rem;
+    color: rgb(26, 26, 46);
+    border-bottom: 2px solid rgb(0, 102, 204);
+    padding-bottom: 10px;
+    margin-bottom: 15px;
+}
+
+/* 5. Margen inferior de la barra de navegación */
+nav {
+    margin-bottom: 25px;
+}
+
+/* 6. Estilo del botón para volver a la página principal */
+nav a {
+    display: inline-block;
+    padding: 8px 14px;
+    background-color: rgb(255, 255, 255);
+    color: rgb(0, 102, 204);
+    text-decoration: none;
+    border-radius: 6px;
+    border: 1px solid rgb(221, 221, 221);
+    font-weight: 500;
+}
+
+/* 7. Efecto hover del botón de volver usando color OKLCH */
+nav a:hover {
+    background-color: oklch(96% 0.02 250);
+    border-color: rgb(0, 102, 204);
+}
+
+/* 8. Contenedor del banner principal con imagen de fondo */
+.bienvenida-banner {
+    position: relative;
+    border-radius: 8px;
+    overflow: hidden;
+    margin-bottom: 25px;
+    border: 1px solid rgb(221, 221, 221);
+    height: 220px;
+    display: flex;
+    align-items: flex-end;
+    background-image: linear-gradient(to top, rgba(0, 0, 0, 0.78), rgba(0, 0, 0, 0.15)), url('https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS7BIndmwbCUkBVrVEz7ge7piXyjBC4RHTtQB6FZCvv0A&s=10');
+    background-size: cover;
+    background-position: center;
+}
+
+/* 9. Caja interior del texto superpuesto sobre la imagen del banner */
+.bienvenida-contenido {
+    padding: 20px 25px;
+    color: rgb(255, 255, 255);
+    width: 100%;
+}
+
+/* 10. Título blanco dentro del banner de Nuestra Cocina */
+.bienvenida-contenido h2 {
+    color: rgb(255, 255, 255);
+    margin: 0 0 4px 0;
+    font-size: 1.4rem;
+}
+
+/* 11. Párrafo descriptivo dentro del banner */
+.bienvenida-contenido p {
+    margin: 0;
+    font-size: 0.95rem;
+    color: rgb(240, 240, 240);
+}
+
+/* 12. Título de la sección de recetas */
+h2 {
+    color: rgb(26, 26, 46);
+    margin-top: 0;
+    margin-bottom: 12px;
+}
+
+/* 13. Lista de enlaces sin viñetas */
+ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+/* 14. Separación vertical entre los elementos de la lista */
+li {
+    margin-bottom: 12px;
+}
+
+/* 15. Tarjetas blancas para cada receta de la carta */
+li a {
+    display: block;
+    padding: 14px 18px;
+    background-color: rgb(255, 255, 255);
+    color: rgb(0, 102, 204);
+    text-decoration: none;
+    border-radius: 8px;
+    border: 1px solid rgb(221, 221, 221);
+    font-weight: 500;
+}
+
+/* 16. Efecto hover al pasar el ratón sobre las recetas */
+li a:hover {
+    background-color: oklch(96% 0.02 250);
+    border-color: rgb(0, 102, 204);
+}
+
+/* 17. Estilo destacado en formato OKLCH para Imágenes y Horario */
+.enlace-destacado {
+    background-color: oklch(96% 0.02 250);
+    border-color: rgb(0, 102, 204);
+    font-weight: 600;
+}
+
+/* 18. Margen superior extra para separar las recetas de los enlaces destacados */
+.separador-enlace {
+    margin-top: 22px;
+}
+
+/* 19. Pie de página centrado usando la clase compartida */
+footer.extremos-restaurante {
+    text-align: center;
+    margin-top: 35px;
+    color: rgb(102, 102, 102);
+    font-size: 0.9rem;
+}
