@@ -1,46 +1,66 @@
+/* Importacion de fuentes desde Google Fonts */
 @import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap');
 
+/* Reseteo general de estilos al inicio del fichero */
 * {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
 }
 
+/* Estilos generales del cuerpo con color en formato hexadecimal */
 body {
     font-family: 'Plus Jakarta Sans', sans-serif;
     background-color: #f6f1ea;
-    color: #2c1e16;
+    color: rgb(44, 30, 22);
     max-width: 750px;
-    margin: 40px auto;
-    padding: 20px;
+    margin: 2.5rem auto;
+    padding: 1.25rem;
     line-height: 1.6;
 }
 
+/* Modelo de cajas aplicado a las etiquetas semanticas header y footer */
 .extremos-restaurante {
     width: 100%;
+    padding: 0.5rem 0;
+    margin-bottom: 1rem;
+    border-bottom: 1px solid #e2d5c5;
 }
 
-/* Cabecera principal */
+/* Cabecera principal identificada por id con color en formato OKLCH */
 #titulo-restaurante {
     font-family: 'Playfair Display', serif;
     font-size: 2.3rem;
-    color: #3d2516;
+    color: oklch(30% 0.06 50);
     border-bottom: 2px solid #b07d4f;
-    padding-bottom: 10px;
-    margin-bottom: 18px;
+    padding-bottom: 0.6rem;
+    margin-bottom: 1.1rem;
 }
 
-/* Barra de navegación */
+/* Alineacion y tamano en em para el icono de Google Fonts */
+.icono-titulo {
+    font-size: 1.1em;
+    vertical-align: middle;
+    margin-right: 0.3em;
+    color: rgb(140, 74, 39);
+}
+
+/* Barra de navegacion con modelo de cajas completo */
 nav {
-    margin-bottom: 25px;
+    margin-bottom: 1.5rem;
+    padding: 0.5rem;
+    border: 1px solid #e2d5c5;
+    border-radius: 10px;
+    background-color: rgb(250, 246, 240);
     display: flex;
-    gap: 12px;
+    gap: 0.75rem;
     flex-wrap: wrap;
 }
 
+/* Enlaces del menu sin subrayado */
 nav a {
     display: inline-block;
-    padding: 8px 16px;
+    padding: 0.5em 1em;
     background-color: #ffffff;
     color: #8c4a27;
     text-decoration: none;
@@ -50,27 +70,25 @@ nav a {
     transition: all 0.2s ease;
 }
 
+/* Efecto hover en los enlaces del menu */
 nav a:hover {
-    background-color: #3d2516;
+    background-color: oklch(30% 0.06 50);
     color: #f6f1ea;
     border-color: #3d2516;
 }
 
-/* Títulos generales */
+/* Tipografia para encabezados */
 h1, h2, h3 {
     font-family: 'Playfair Display', serif;
     color: #3d2516;
 }
 
-/* =========================================
-   ESTILOS DEL INDEX (PORTADA Y CARTA)
-   ========================================= */
-
+/* Banner de bienvenida de la portada */
 .bienvenida-banner {
     position: relative;
     border-radius: 12px;
     overflow: hidden;
-    margin-bottom: 30px;
+    margin-bottom: 1.8rem;
     border: 1px solid #d4a373;
     height: 230px;
     display: flex;
@@ -81,44 +99,50 @@ h1, h2, h3 {
     box-shadow: 0 6px 16px rgba(44, 30, 22, 0.12);
 }
 
+/* Contenedor de texto dentro del banner */
 .bienvenida-contenido {
-    padding: 22px 26px;
+    padding: 1.4rem 1.6rem;
     color: #ffffff;
     width: 100%;
 }
 
+/* Titulo dentro del banner */
 .bienvenida-contenido h2 {
     color: #f6e3c5;
-    margin: 0 0 6px 0;
+    margin: 0 0 0.4em 0;
     font-size: 1.6rem;
 }
 
+/* Parrafo descriptivo dentro del banner */
 .bienvenida-contenido p {
     margin: 0;
     font-size: 0.95rem;
     color: #f0ebe3;
 }
 
+/* Titulos de seccion */
 section > h2 {
     margin-top: 0;
-    margin-bottom: 16px;
+    margin-bottom: 1rem;
     font-size: 1.7rem;
 }
 
-/* Botones de lista solo en el index */
-ul:not(article ul) {
-    list-style: none;
-    padding: 0;
+/* Lista no ordenada de la carta con vinetas cuadradas */
+.lista-carta {
+    list-style-type: square;
+    padding-left: 1.5rem;
     margin: 0;
 }
 
-ul:not(article ul) li {
-    margin-bottom: 12px;
+/* Separacion de elementos de la carta */
+.lista-carta li {
+    margin-bottom: 0.75rem;
 }
 
-ul:not(article ul) li a {
+/* Tarjetas de enlace de la carta sin subrayado */
+.lista-carta li a {
     display: block;
-    padding: 15px 20px;
+    padding: 0.9em 1.2em;
     background-color: #ffffff;
     color: #5c3a21;
     text-decoration: none;
@@ -130,100 +154,114 @@ ul:not(article ul) li a {
     box-shadow: 0 2px 6px rgba(44, 30, 22, 0.04);
 }
 
-ul:not(article ul) li a:hover {
+/* Efecto hover en tarjetas de la carta */
+.lista-carta li a:hover {
     background-color: #fdfaf6;
     border-color: #8c4a27;
     color: #8c4a27;
     transform: translateX(6px);
 }
 
+/* Boton destacado de acceso al horario */
 .enlace-destacado {
-    background-color: #3d2516 !important;
+    background-color: oklch(30% 0.06 50) !important;
     color: #f6f1ea !important;
     border: 1px solid #3d2516 !important;
     border-left: 5px solid #d4a373 !important;
     text-align: center;
 }
 
+/* Hover del boton destacado de horario */
 .enlace-destacado:hover {
-    background-color: #8c4a27 !important;
+    background-color: rgb(140, 74, 39) !important;
     color: #ffffff !important;
     border-color: #8c4a27 !important;
     transform: translateY(-2px);
 }
 
+/* Separacion superior para el enlace del horario */
 .separador-enlace {
-    margin-top: 24px;
+    margin-top: 1.5rem;
 }
 
-/* =========================================
-   ESTILOS DE LAS PÁGINAS DE RECETAS
-   ========================================= */
-
+/* Contenedor principal de seccion */
 main > section {
     background-color: #ffffff;
-    padding: 28px;
+    padding: 1.75rem;
     border-radius: 12px;
     border: 1px solid #e2d5c5;
     box-shadow: 0 4px 14px rgba(44, 30, 22, 0.06);
 }
 
-/* Foto del plato */
+/* Imagen principal de cada receta */
 main img {
     width: 100%;
     max-height: 380px;
     object-fit: cover;
     border-radius: 10px;
     border: 1px solid #d4a373;
-    margin-bottom: 22px;
+    margin-bottom: 1.4rem;
     box-shadow: 0 4px 10px rgba(44, 30, 22, 0.1);
 }
 
-/* Bloques de Ingredientes y Preparación */
+/* Bloques de ingredientes y preparacion */
 article {
     background-color: #fdfaf6;
     border: 1px solid #ede2d5;
     border-left: 4px solid #b07d4f;
     border-radius: 8px;
-    padding: 18px 22px;
-    margin-bottom: 18px;
+    padding: 1.1rem 1.4rem;
+    margin-bottom: 1.1rem;
 }
 
+/* Eliminar margen inferior del ultimo bloque */
 article:last-child {
     margin-bottom: 0;
 }
 
+/* Subtitulos de recetas */
 article h3 {
     color: #8c4a27;
     font-size: 1.35rem;
     border-bottom: 1px solid #e2d5c5;
-    padding-bottom: 6px;
-    margin-bottom: 12px;
+    padding-bottom: 0.4rem;
+    margin-bottom: 0.75rem;
 }
 
-article ul, article ol {
-    padding-left: 22px;
+/* Listas dentro de recetas con vinetas cuadradas en ul */
+article ul {
+    list-style-type: square;
+    padding-left: 1.4rem;
 }
 
+/* Listas ordenadas de preparacion */
+article ol {
+    padding-left: 1.4rem;
+}
+
+/* Elementos de lista en recetas */
 article li {
-    margin-bottom: 8px;
+    margin-bottom: 0.5rem;
     color: #2c1e16;
 }
 
+/* Color de los marcadores de lista no ordenada */
 article ul li::marker {
     color: #b07d4f;
 }
 
+/* Color de los numeros de lista ordenada */
 article ol li::marker {
     color: #8c4a27;
     font-weight: 700;
 }
 
-/* Nota al pie de la receta */
+/* Nota adicional en etiqueta aside */
 aside {
-    margin-top: 16px;
-    padding: 12px 18px;
+    margin-top: 1rem;
+    padding: 0.75rem 1.1rem;
     background-color: #efe6da;
+    border: 1px solid #d4a373;
     border-radius: 8px;
     font-size: 0.92rem;
     font-style: italic;
@@ -231,13 +269,10 @@ aside {
     text-align: center;
 }
 
-/* =========================================
-   TABLAS (PARA HORARIO.HTML) Y FOOTER
-   ========================================= */
-
-table {
+/* Tabla del horario del restaurante */
+.tabla-horario {
     width: 100%;
-    margin: 20px 0;
+    margin: 1.25rem 0;
     border-collapse: collapse;
     background-color: #ffffff;
     border-radius: 10px;
@@ -245,22 +280,51 @@ table {
     box-shadow: 0 3px 8px rgba(44, 30, 22, 0.06);
 }
 
-th, td {
+/* Celdas y encabezados de la tabla */
+.tabla-horario th, .tabla-horario td {
     border: 1px solid #e2d5c5;
-    padding: 12px;
+    padding: 0.75rem;
     text-align: center;
 }
 
-th {
+/* Cabecera de la tabla */
+.tabla-horario th {
     background-color: #3d2516;
     color: #f6f1ea;
     font-family: 'Playfair Display', serif;
 }
 
+/* Color para las filas impares del horario */
+.tabla-horario tbody tr:nth-child(odd) {
+    background-color: #fdfaf6;
+}
+
+/* Color para las filas pares del horario */
+.tabla-horario tbody tr:nth-child(even) {
+    background-color: #f2e8dc;
+}
+
+/* Efecto hover al pasar el raton por las filas del horario */
+.tabla-horario tbody tr:hover {
+    background-color: oklch(86% 0.05 65);
+    cursor: pointer;
+}
+
+/* Etiqueta de dia cerrado en el horario */
+.cerrado {
+    color: rgb(185, 28, 28);
+    font-weight: 600;
+    background-color: #fef2f2;
+    padding: 0.2em 0.5em;
+    border-radius: 4px;
+    font-size: 0.9em;
+}
+
+/* Pie de pagina centrado */
 footer {
     text-align: center;
-    margin-top: 35px;
-    padding-top: 15px;
+    margin-top: 2.2rem;
+    padding-top: 1rem;
     border-top: 1px solid #e2d5c5;
     color: #7a6555;
     font-size: 0.9rem;

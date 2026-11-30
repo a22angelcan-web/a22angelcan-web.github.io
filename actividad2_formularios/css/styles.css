@@ -1,18 +1,43 @@
-/* Reseteo general de márgenes, rellenos y modelo de caja */
+/* Reseteo general de margenes, rellenos y modelo de caja */
 * {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
 }
 
-
+/* Estilos generales del cuerpo */
 body {
     font-family: Arial, sans-serif;
     padding: 20px;
     background-color: #ffffff;
 }
 
+/* Contenedor de la barra de navegacion para volver */
+.barra-volver {
+    margin: 15px 0 25px 0;
+}
 
+/* Enlace del boton volver */
+.barra-volver a {
+    display: inline-block;
+    padding: 8px 14px;
+    background-color: #ffffff;
+    color: #0066cc;
+    text-decoration: none;
+    border-radius: 6px;
+    border: 1px solid #dddddd;
+    font-family: system-ui, -apple-system, sans-serif;
+    font-weight: 500;
+    font-size: 0.95rem;
+}
+
+/* Efecto hover en el boton volver */
+.barra-volver a:hover {
+    background-color: #eef5ff;
+    border-color: #0066cc;
+}
+
+/* Titulo principal del primer formulario */
 h1 {
     font-family: "Comic Sans MS", cursive, sans-serif;
     text-align: center;
@@ -20,19 +45,19 @@ h1 {
     margin-bottom: 15px;
 }
 
-
+/* Contenedor general de los formularios */
 form {
     width: 650px;
     margin: 0 auto 30px auto;
 }
 
-
+/* Espaciado de los grupos de campos */
 fieldset {
     padding: 15px;
     margin-bottom: 10px;
 }
 
-
+/* Leyendas del formulario de ciclos */
 .form-ciclos legend {
     background-color: #ffffff;
     border: 1px solid #666666;
@@ -41,26 +66,26 @@ fieldset {
     font-size: 13px;
 }
 
-
+/* Bloque gris de datos personales */
 .bloque-gris {
     background-color: #b3b3b3;
     border: 1px solid #808080;
 }
 
-
+/* Bloque naranja de forma de acceso */
 .bloque-naranja {
     background-color: #f3c69f;
     border: 1px solid #c29b7a;
 }
 
-
+/* Bloque granate de documentos adjuntados */
 .bloque-granate {
     background-color: #a67171;
     border: 1px solid #7a4f4f;
     color: #ffffff;
 }
 
-
+/* Distribucion flexible por filas */
 .fila {
     display: flex;
     gap: 15px;
@@ -68,7 +93,7 @@ fieldset {
     font-size: 13px;
 }
 
-
+/* Sangria para subopciones de acceso directo */
 .sub-opciones {
     margin-left: 35px;
     margin-top: 5px;
@@ -77,36 +102,36 @@ fieldset {
     font-size: 13px;
 }
 
-
+/* Campo de texto ancho para direccion */
 .largo {
     width: 280px;
 }
 
-
+/* Contenedor centrado de botones */
 .botones-centro {
     text-align: center;
     margin-top: 10px;
 }
 
-
+/* Estilo de los botones de envio y borrado */
 .botones-centro input {
     padding: 4px 12px;
     margin: 0 5px;
 }
 
-
+/* Linea separadora entre formularios */
 hr {
     margin: 40px 0;
 }
 
-
+/* Texto introductorio del segundo formulario */
 .intro-club {
     text-align: center;
     margin-bottom: 15px;
     font-size: 15px;
 }
 
-
+/* Leyendas del formulario del club */
 .form-club legend {
     text-align: right;
     font-style: italic;
@@ -114,7 +139,7 @@ hr {
     padding: 0 10px;
 }
 
-
+/* Bloque de datos personales del club */
 .club-datos {
     background-color: #c28e36;
     border: none;
@@ -124,7 +149,7 @@ hr {
     font-size: 13px;
 }
 
-
+/* Bloque de informacion de interes del club */
 .club-interes {
     background-color: #f5bc51;
     border: none;
@@ -133,12 +158,12 @@ hr {
     font-size: 13px;
 }
 
-
+/* Separacion de parrafos en datos del club */
 .club-datos p {
     margin-bottom: 8px;
 }
 
-
+/* Etiquetas alineadas a la derecha */
 .etiqueta-alineada {
     display: inline-block;
     width: 140px;
@@ -147,12 +172,12 @@ hr {
     margin-right: 8px;
 }
 
-
+/* Campos de texto largos del club */
 .input-largo {
     width: 350px;
 }
 
-
+/* Cuadricula de tres columnas para actividades */
 .grid-actividades {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
@@ -160,7 +185,7 @@ hr {
     margin: 8px 0 15px 0;
 }
 
-
+/* Area de texto para motivos */
 textarea {
     width: 100%;
     margin: 5px 0 12px 0;

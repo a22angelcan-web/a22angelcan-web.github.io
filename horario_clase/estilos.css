@@ -1,0 +1,133 @@
+/* Reseteo general de estilos */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Estilos generales del cuerpo de la pagina */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f4f7f6;
+    color: #2c3e50;
+    margin: 0;
+    padding: 30px;
+}
+
+/* Estilo del titulo principal */
+h1 {
+    color: #1a252f;
+    margin-bottom: 20px;
+    font-size: 2rem;
+}
+
+/* Estilo general de la tabla del horario */
+table {
+    border-collapse: collapse;
+    width: 100%;
+    max-width: 900px;
+    background-color: #ffffff;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+/* Estilo de celdas y encabezados */
+th, td {
+    border: 1px solid #dce1e5;
+    padding: 14px 10px;
+    text-align: center;
+    font-weight: 600;
+    font-size: 1rem;
+}
+
+/* Estilo de la fila de cabecera */
+th {
+    background-color: #1e3a5f;
+    color: #ffffff;
+    font-size: 1.05rem;
+    letter-spacing: 0.5px;
+}
+
+/* Columna de las horas */
+.hora {
+    background-color: #e9ecef;
+    color: #343a40;
+    font-weight: 600;
+    width: 140px;
+}
+
+/* Color asignatura SOR */
+.sor {
+    background-color: #ffccd5;
+    color: #590d22;
+}
+
+/* Color asignatura APW */
+.apw {
+    background-color: #bde0fe;
+    color: #023047;
+}
+
+/* Color asignatura SER */
+.ser {
+    background-color: #e0aaff;
+    color: #240046;
+}
+
+/* Color asignatura OPW */
+.opw {
+    background-color: #b7e4c7;
+    color: #1b4332;
+}
+
+/* Color asignatura SI */
+.si {
+    background-color: #ffe599;
+    color: #5c4000;
+}
+
+/* Color asignatura Ingles */
+.ingles {
+    background-color: #ffd6a5;
+    color: #6b2d00;
+}
+
+/* Color asignatura PI */
+.pi {
+    background-color: #a8dadc;
+    color: #1d3557;
+}
+
+/* Color asignatura IPE */
+.ipe {
+    background-color: #d8e2dc;
+    color: #2b2d42;
+}
+
+/* Estilo de las filas de recreo y fin de jornada */
+.recreo, .fin {
+    background-color: #f1f3f5;
+    color: #495057;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+}
+
+/* Boton para volver al inicio */
+.volver {
+    display: inline-block;
+    margin-top: 22px;
+    padding: 8px 14px;
+    background-color: #ffffff;
+    color: #1e3a5f;
+    text-decoration: none;
+    border-radius: 6px;
+    border: 1px solid #dce1e5;
+    font-weight: 500;
+}
+
+/* Efecto hover del boton volver */
+.volver:hover {
+    background-color: #eef5ff;
+    border-color: #1e3a5f;
+}
