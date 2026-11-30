@@ -1,0 +1,267 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    background-color: #f6f1ea;
+    color: #2c1e16;
+    max-width: 750px;
+    margin: 40px auto;
+    padding: 20px;
+    line-height: 1.6;
+}
+
+.extremos-restaurante {
+    width: 100%;
+}
+
+/* Cabecera principal */
+#titulo-restaurante {
+    font-family: 'Playfair Display', serif;
+    font-size: 2.3rem;
+    color: #3d2516;
+    border-bottom: 2px solid #b07d4f;
+    padding-bottom: 10px;
+    margin-bottom: 18px;
+}
+
+/* Barra de navegación */
+nav {
+    margin-bottom: 25px;
+    display: flex;
+    gap: 12px;
+    flex-wrap: wrap;
+}
+
+nav a {
+    display: inline-block;
+    padding: 8px 16px;
+    background-color: #ffffff;
+    color: #8c4a27;
+    text-decoration: none;
+    border-radius: 8px;
+    border: 1px solid #e2d5c5;
+    font-weight: 600;
+    transition: all 0.2s ease;
+}
+
+nav a:hover {
+    background-color: #3d2516;
+    color: #f6f1ea;
+    border-color: #3d2516;
+}
+
+/* Títulos generales */
+h1, h2, h3 {
+    font-family: 'Playfair Display', serif;
+    color: #3d2516;
+}
+
+/* =========================================
+   ESTILOS DEL INDEX (PORTADA Y CARTA)
+   ========================================= */
+
+.bienvenida-banner {
+    position: relative;
+    border-radius: 12px;
+    overflow: hidden;
+    margin-bottom: 30px;
+    border: 1px solid #d4a373;
+    height: 230px;
+    display: flex;
+    align-items: flex-end;
+    background-image: linear-gradient(to top, rgba(28, 17, 10, 0.85), rgba(28, 17, 10, 0.15)), url('https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS7BIndmwbCUkBVrVEz7ge7piXyjBC4RHTtQB6FZCvv0A&s=10');
+    background-size: cover;
+    background-position: center;
+    box-shadow: 0 6px 16px rgba(44, 30, 22, 0.12);
+}
+
+.bienvenida-contenido {
+    padding: 22px 26px;
+    color: #ffffff;
+    width: 100%;
+}
+
+.bienvenida-contenido h2 {
+    color: #f6e3c5;
+    margin: 0 0 6px 0;
+    font-size: 1.6rem;
+}
+
+.bienvenida-contenido p {
+    margin: 0;
+    font-size: 0.95rem;
+    color: #f0ebe3;
+}
+
+section > h2 {
+    margin-top: 0;
+    margin-bottom: 16px;
+    font-size: 1.7rem;
+}
+
+/* Botones de lista solo en el index */
+ul:not(article ul) {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+ul:not(article ul) li {
+    margin-bottom: 12px;
+}
+
+ul:not(article ul) li a {
+    display: block;
+    padding: 15px 20px;
+    background-color: #ffffff;
+    color: #5c3a21;
+    text-decoration: none;
+    border-radius: 10px;
+    border: 1px solid #e2d5c5;
+    border-left: 5px solid #b07d4f;
+    font-weight: 600;
+    transition: all 0.25s ease;
+    box-shadow: 0 2px 6px rgba(44, 30, 22, 0.04);
+}
+
+ul:not(article ul) li a:hover {
+    background-color: #fdfaf6;
+    border-color: #8c4a27;
+    color: #8c4a27;
+    transform: translateX(6px);
+}
+
+.enlace-destacado {
+    background-color: #3d2516 !important;
+    color: #f6f1ea !important;
+    border: 1px solid #3d2516 !important;
+    border-left: 5px solid #d4a373 !important;
+    text-align: center;
+}
+
+.enlace-destacado:hover {
+    background-color: #8c4a27 !important;
+    color: #ffffff !important;
+    border-color: #8c4a27 !important;
+    transform: translateY(-2px);
+}
+
+.separador-enlace {
+    margin-top: 24px;
+}
+
+/* =========================================
+   ESTILOS DE LAS PÁGINAS DE RECETAS
+   ========================================= */
+
+main > section {
+    background-color: #ffffff;
+    padding: 28px;
+    border-radius: 12px;
+    border: 1px solid #e2d5c5;
+    box-shadow: 0 4px 14px rgba(44, 30, 22, 0.06);
+}
+
+/* Foto del plato */
+main img {
+    width: 100%;
+    max-height: 380px;
+    object-fit: cover;
+    border-radius: 10px;
+    border: 1px solid #d4a373;
+    margin-bottom: 22px;
+    box-shadow: 0 4px 10px rgba(44, 30, 22, 0.1);
+}
+
+/* Bloques de Ingredientes y Preparación */
+article {
+    background-color: #fdfaf6;
+    border: 1px solid #ede2d5;
+    border-left: 4px solid #b07d4f;
+    border-radius: 8px;
+    padding: 18px 22px;
+    margin-bottom: 18px;
+}
+
+article:last-child {
+    margin-bottom: 0;
+}
+
+article h3 {
+    color: #8c4a27;
+    font-size: 1.35rem;
+    border-bottom: 1px solid #e2d5c5;
+    padding-bottom: 6px;
+    margin-bottom: 12px;
+}
+
+article ul, article ol {
+    padding-left: 22px;
+}
+
+article li {
+    margin-bottom: 8px;
+    color: #2c1e16;
+}
+
+article ul li::marker {
+    color: #b07d4f;
+}
+
+article ol li::marker {
+    color: #8c4a27;
+    font-weight: 700;
+}
+
+/* Nota al pie de la receta */
+aside {
+    margin-top: 16px;
+    padding: 12px 18px;
+    background-color: #efe6da;
+    border-radius: 8px;
+    font-size: 0.92rem;
+    font-style: italic;
+    color: #5c3a21;
+    text-align: center;
+}
+
+/* =========================================
+   TABLAS (PARA HORARIO.HTML) Y FOOTER
+   ========================================= */
+
+table {
+    width: 100%;
+    margin: 20px 0;
+    border-collapse: collapse;
+    background-color: #ffffff;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 3px 8px rgba(44, 30, 22, 0.06);
+}
+
+th, td {
+    border: 1px solid #e2d5c5;
+    padding: 12px;
+    text-align: center;
+}
+
+th {
+    background-color: #3d2516;
+    color: #f6f1ea;
+    font-family: 'Playfair Display', serif;
+}
+
+footer {
+    text-align: center;
+    margin-top: 35px;
+    padding-top: 15px;
+    border-top: 1px solid #e2d5c5;
+    color: #7a6555;
+    font-size: 0.9rem;
+}
