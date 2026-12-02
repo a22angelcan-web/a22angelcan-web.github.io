@@ -131,12 +131,16 @@ hr {
     font-size: 15px;
 }
 
-/* Leyendas del formulario del club */
+/* Leyendas del formulario del club (DENTRO DEL CUADRO) */
 .form-club legend {
-    text-align: right;
-    font-style: italic;
+    float: left;
+    width: 100%;
+    text-align: left;
+    font-style: normal;
+    font-weight: bold;
     font-size: 14px;
-    padding: 0 10px;
+    margin-bottom: 12px;
+    padding: 0;
 }
 
 /* Bloque de datos personales del club */
